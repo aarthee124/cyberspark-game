@@ -1,0 +1,6 @@
+{
+  "name": "WINGDING",
+  "description": "A realistic 3D flying adventure with eagle wings across peaceful nature, heavy rain, and fierce storms to rescue an injured traveler and reach the hospital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

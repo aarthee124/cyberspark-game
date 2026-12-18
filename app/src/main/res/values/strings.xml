@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">WINGDING</string>
+    <string name="game_title">WINGDING</string>
+    <string name="game_subtitle">Spread Your Wings • Weather the Storm • Save a Life</string>
+    <string name="action_start_flight">TAKE FLIGHT</string>
+    <string name="action_select_hero">CHOOSE YOUR HERO</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">FLY AGAIN</string>
+    <string name="action_home">HOME</string>
+    <string name="action_use_kit">APPLY FIRST-AID KIT</string>
+    <string name="label_paused">FLIGHT PAUSED</string>
+    <string name="label_game_over">FLIGHT INTERRUPTED</string>
+    <string name="label_mission_complete">ARRIVED AT HOSPITAL</string>
+    <string name="ending_quote">Every journey has struggles.\nBut kindness gives it a purpose.</string>
+    <string name="cd_up">Fly upward</string>
+    <string name="cd_down">Fly downward</string>
+    <string name="cd_left">Move left</string>
+    <string name="cd_right">Move right</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_sound">Toggle sound</string>
+    <string name="cd_health">Health</string>
+    <string name="cd_energy">Flight Energy</string>
+    <string name="cd_first_aid">First-aid kits in backpack</string>
+</resources>
